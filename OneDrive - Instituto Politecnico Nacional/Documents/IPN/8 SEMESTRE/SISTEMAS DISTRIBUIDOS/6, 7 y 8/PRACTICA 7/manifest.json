@@ -1,0 +1,23 @@
+{
+  "name": "PWA Docker Práctica 7 - Sistemas Distribuidos",
+  "short_name": "PWA-Docker",
+  "description": "PWA servida desde un contenedor NGINX.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007bff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "imagenes/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "imagenes/icon-512.png", 
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
+

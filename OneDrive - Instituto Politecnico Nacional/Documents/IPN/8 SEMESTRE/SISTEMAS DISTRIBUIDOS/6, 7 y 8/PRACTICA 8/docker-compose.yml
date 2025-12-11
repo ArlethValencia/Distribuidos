@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  weather-service:
+    build: ./weather_service
+    container_name: weather_service_app
+    ports:
+      - "5001:5001"
+
+  gateway-service:
+    build: ./gateway_service
+    container_name: gateway_service_app
+    ports:
+      - "5000:5000"
+    depends_on:
+      - weather-service
+
+      
